@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 def extract_all_features(text):
     # Check if text is valid
     if not isinstance(text, str) or len(text.strip()) == 0:
